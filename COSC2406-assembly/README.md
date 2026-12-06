@@ -10,6 +10,6 @@ Based on *Assembly Language for x86 Processors* (Irvine), chapters 1–10 and 12
 - [x] Ch 5–6: procedures, conditional processing
 - [x] Ch 7: shifts, MUL/DIV
 - [x] Ch 8: stack frames, INVOKE/PROTO/LOCAL
-- [ ] Ch 9: strings and 2D arrays
-- [ ] Ch 10: structures and unions
-- [ ] Ch 12: floating point
+- [x] Ch 9: strings and 2D arrays
+- [x] Ch 10: structures and unions
+- [x] Ch 12: floating point
