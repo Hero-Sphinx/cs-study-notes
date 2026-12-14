@@ -7,6 +7,14 @@ My study notes and practice questions for my computer science courses at Algoma 
 | COSC2406 | Assembly Language Programming (x86, MASM, Irvine32) | [Final exam study pack](COSC2406-assembly/) |
 | Calculus | Limits, derivatives, integrals, ln and exponentials | [Final exam study pack](calculus/) |
 
+## Fall 2026 finals
+
+- [x] Data Structures & Algorithms (Fri 11 Dec), done ✅
+- [ ] Calculus (Tue 15 Dec)
+- [ ] Discrete Mathematics (Tue 15 Dec)
+- [ ] Linear Algebra (Wed 16 Dec)
+- [ ] Assembly Language, COSC2406 (Thu 17 Dec)
+
 ## How I use these
 1. Read one chapter's cheat sheet.
 2. Answer the practice questions without looking.
