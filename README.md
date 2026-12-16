@@ -10,8 +10,8 @@ My study notes and practice questions for my computer science courses at Algoma 
 ## Fall 2026 finals
 
 - [x] Data Structures & Algorithms (Fri 11 Dec), done ✅
-- [ ] Calculus (Tue 15 Dec)
-- [ ] Discrete Mathematics (Tue 15 Dec)
+- [x] Calculus (Tue 15 Dec), done ✅
+- [x] Discrete Mathematics (Tue 15 Dec), done ✅
 - [ ] Linear Algebra (Wed 16 Dec)
 - [ ] Assembly Language, COSC2406 (Thu 17 Dec)
 
