@@ -12,7 +12,7 @@ My study notes and practice questions for my computer science courses at Algoma 
 - [x] Data Structures & Algorithms (Fri 11 Dec), done ✅
 - [x] Calculus (Tue 15 Dec), done ✅
 - [x] Discrete Mathematics (Tue 15 Dec), done ✅
-- [ ] Linear Algebra (Wed 16 Dec)
+- [x] Linear Algebra (Wed 16 Dec), done ✅
 - [ ] Assembly Language, COSC2406 (Thu 17 Dec)
 
 ## How I use these
